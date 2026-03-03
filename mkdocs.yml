@@ -1,0 +1,28 @@
+site_name: TechWeek 2026
+site_description: Documentação oficial do evento TechWeek
+site_author: Luiz Felipe
+
+theme:
+  name: material
+  logo: assets/logo.png
+  palette:
+    - scheme: default
+      primary: deep purple
+      accent: cyan
+      toggle:
+        icon: material/weather-night
+        name: Modo escuro
+
+    - scheme: slate
+      primary: deep purple
+      accent: cyan
+      toggle:
+        icon: material/weather-sunny
+        name: Modo claro
+
+nav:
+  - Início: index.md
+  - Sobre: sobre.md
+  - Programação: programacao.md
+  - Palestrantes: palestrantes.md
+  - Contato: contato.md
